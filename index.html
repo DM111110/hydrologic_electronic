@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ՀԷԿ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@100..900&display=swap');
+        body { font-family: 'Noto Sans Armenian', sans-serif; scroll-behavior: smooth; }
+        .glass-effect { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .gradient-text { background: linear-gradient(90deg, #3b82f6, #10b981); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        section { padding: 100px 20px; }
+        .tech-card { border-left: 4px solid #3b82f6; transition: all 0.3s ease; }
+        .tech-card:hover { background: rgba(59, 130, 246, 0.1); transform: translateX(10px); }
+        .stat-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .stat-card:hover { transform: translateY(-10px); background: rgba(255, 255, 255, 0.08); }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-slate-200">
+
+    <nav class="fixed w-full z-50 border-b border-white/10 bg-[#0f172a]/80 backdrop-blur-lg">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-3xl font-black tracking-tighter text-white uppercase italic">ՀԷԿ<span class="text-blue-500">.</span></div>
+            <div class="hidden md:flex space-x-8 text-[10px] uppercase tracking-[0.2em] font-bold">
+                <a href="#engineering" class="hover:text-blue-400 transition">Ինժեներիա</a>
+                <a href="#finance" class="hover:text-blue-400 transition">Ֆինանսներ</a>
+                <a href="#operation" class="hover:text-blue-400 transition">Շահագործում</a>
+                <a href="#risks" class="hover:text-blue-400 transition">Ռիսկեր</a>
+                <a href="#ecology" class="hover:text-blue-400 transition">Էկոլոգիա</a>
+                <a href="#strategy" class="hover:text-green-400 transition">Ռազմավարություն</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="h-screen flex flex-col justify-center items-center text-center px-4 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-20"></div>
+        <div class="relative z-10">
+            <h1 class="text-5xl md:text-8xl font-black mb-8 leading-none uppercase tracking-tighter">
+                Հիդրոէներգետիկ <br><span class="gradient-text">Համակարգերի</span> Վերլուծություն
+            </h1>
+            <p class="max-w-4xl text-lg text-slate-400 mb-12 leading-relaxed mx-auto">
+            </p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="#engineering" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold transition shadow-lg shadow-blue-500/20 uppercase text-xs tracking-widest">Սկսել ուսումնասիրությունը</a>
+                <a href="#finance" class="glass-effect hover:bg-white/10 text-white px-8 py-4 rounded-full font-bold transition uppercase text-xs tracking-widest">Տնտեսական տվյալներ</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto">
+
+        <section id="engineering" class="grid md:grid-cols-2 gap-20 items-center">
+            <div>
+                <h2 class="text-xs font-bold text-blue-500 uppercase tracking-[0.4em] mb-4">01. Տեխնիկական Բնութագիր</h2>
+                <h3 class="text-4xl font-bold mb-8 uppercase italic">Հզորության Հաշվարկման Մոդելավորում</h3>
+                <p class="text-slate-400 mb-8 leading-relaxed text-lg">
+                    Հիդրոէլեկտրակայանի արտադրողականությունը պայմանավորված է հիդրավլիկական էներգիայի տրանսֆորմացիայի արդյունավետությամբ։ Հաշվարկները հիմնված են ջրի ծախսի ($Q$) և ճնշումային բարձրության ($H$) դինամիկ փոփոխականների վրա։
+                </p>
+                <div class="glass-effect p-10 rounded-3xl border-blue-500/20 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <i class="fas fa-bolt text-6xl text-blue-500"></i>
+                    </div>
+                    <p class="text-3xl font-mono text-white text-center mb-6">$$P = \eta \cdot \rho \cdot g \cdot Q \cdot H$$</p>
+                    <div class="grid grid-cols-2 gap-4 text-[10px] text-slate-500 uppercase font-black tracking-widest pt-6 border-t border-white/5">
+                        <div>$\eta$ — Համակարգային ՕԳԳ</div>
+                        <div>$\rho$ — Ջրի խտություն ($1000 \, kg/m^3$)</div>
+                        <div>$Q$ — Ջրի ծախս ($m^3/s$)</div>
+                        <div>$H$ — Ճնշման բարձրություն ($m$)</div>
+                    </div>
+                </div>
+            </div>
+            <div class="space-y-6">
+                <div class="glass-effect p-6 rounded-2xl tech-card">
+                    <h4 class="font-bold text-xl mb-2 text-white italic">Pelton Տուրբիններ</h4>
+                    <p class="text-sm text-slate-400 uppercase">Կիրառվում են բարձր անկման բարձրությունների (200մ+) և սակավաջուր հոսքերի դեպքում։ Ապահովում են կայուն ՕԳԳ ծախսի տատանումների պայմաններում։</p>
+                </div>
+                <div class="glass-effect p-6 rounded-2xl tech-card" style="border-color: #10b981;">
+                    <h4 class="font-bold text-xl mb-2 text-white italic">Francis Տուրբիններ</h4>
+                    <p class="text-sm text-slate-400 uppercase">Ամենատարածված տիպը միջին բարձրությունների համար։ Աչքի են ընկնում բարձր հուսալիությամբ և կոմպակտ չափսերով։</p>
+                </div>
+                <div class="glass-effect p-6 rounded-2xl tech-card" style="border-color: #f59e0b;">
+                    <h4 class="font-bold text-xl mb-2 text-white italic">Kaplan Տուրբիններ</h4>
+                    <p class="text-sm text-slate-400 uppercase">Օպտիմալ են ցածր ճնշման և մեծ ջրային ծավալների համար։ Ունեն կարգավորվող թիակներ՝ հոսքի փոփոխությանը հարմարվելու համար։</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="finance" class="bg-white/5 rounded-[50px] p-12 border border-white/10">
+            <h2 class="text-[10px] font-bold text-green-400 uppercase tracking-[0.5em] mb-4 text-center">02. Տնտեսական Արդյունավետություն</h2>
+            <h3 class="text-4xl font-bold mb-16 text-center uppercase tracking-tighter italic text-white">Ներդրումային Մատրիցա</h3>
+            
+            <div class="grid md:grid-cols-3 gap-10 mb-20">
+                <div class="text-center glass-effect p-8 rounded-2xl stat-card">
+                    <div class="text-slate-500 text-[10px] font-bold uppercase mb-4">LCOE (Միջինացված արժեք)</div>
+                    <p class="text-2xl font-mono text-white">$$LCOE = \frac{\sum (I_t + M_t)}{\sum E_t}$$</p>
+                    <p class="text-[10px] text-slate-500 mt-4 uppercase tracking-widest">1 կՎտԺ-ի արտադրության ինքնարժեքը</p>
+                </div>
+                <div class="text-center glass-effect p-8 rounded-2xl stat-card">
+                    <div class="text-slate-500 text-[10px] font-bold uppercase mb-4">NPV (Զուտ ներկա արժեք)</div>
+                    <p class="text-2xl font-mono text-white">$$NPV = \sum_{t=1}^{n} \frac{CF_t}{(1+r)^t} - I_0$$</p>
+                    <p class="text-[10px] text-slate-500 mt-4 uppercase tracking-widest">Նախագծի ընդհանուր շահութաբերություն</p>
+                </div>
+                <div class="text-center glass-effect p-8 rounded-2xl border-green-500/20 stat-card">
+                    <div class="text-slate-500 text-[10px] font-bold uppercase mb-4">ROI (Վերադարձելիություն)</div>
+                    <p class="text-5xl font-black text-green-500 mt-4 tracking-tighter">14.2%</p>
+                    <p class="text-[10px] text-slate-500 mt-2 uppercase tracking-widest">Տարեկան միջին եկամտաբերություն</p>
+                </div>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left glass-effect rounded-3xl overflow-hidden">
+                    <thead class="bg-white/10 text-[10px] uppercase font-bold text-slate-400">
+                        <tr>
+                            <th class="p-8 italic">Ցուցանիշի անվանում</th>
+                            <th class="p-8 italic">Գնահատված միջակայք</th>
+                            <th class="p-8 italic">Ազդեցությունը բյուջեի վրա</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-white/5 text-sm uppercase font-medium">
+                        <tr>
+                            <td class="p-6">Կապիտալ ներդրումներ (1 ՄՎտ)</td>
+                            <td class="p-6 text-blue-400 font-mono">$1.1M - $1.4M</td>
+                            <td class="p-6 text-slate-500">Բարձր (Սկզբնական)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6">Գործառնական ծախսեր (Տարեկան)</td>
+                            <td class="p-6 text-blue-400 font-mono">$35,000 - $55,000</td>
+                            <td class="p-6 text-slate-500">Ցածր (Ընթացիկ)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6">Վաճառքի սակագին (ՀՀ)</td>
+                            <td class="p-6 text-green-400 font-mono">24.5 - 28.2 AMD</td>
+                            <td class="p-6 text-slate-500">Եկամտային հոսք</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6">Հետգնման ժամկետ</td>
+                            <td class="p-6 text-white font-bold italic">7 - 9 Տարի</td>
+                            <td class="p-6 text-slate-500">Օպտիմալ</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="operation" class="py-24">
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/3">
+                    <h2 class="text-xs font-bold text-yellow-500 uppercase tracking-[0.4em] mb-4">03. Շահագործում</h2>
+                    <h3 class="text-3xl font-bold mb-6 uppercase italic">Տեխնիկական Մոնիթորինգ</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        Ժամանակակից ՀԷԿ-երը պահանջում են ավտոմատացված SCADA համակարգեր՝ հեռակա կառավարման և պարամետրերի վերահսկման համար։ Սա նվազեցնում է մարդկային գործոնի ռիսկը և բարձրացնում անվտանգությունը։
+                    </p>
+                </div>
+                <div class="md:w-2/3 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="glass-effect p-8 rounded-3xl border border-white/5">
+                        <i class="fas fa-microchip text-3xl text-blue-500 mb-4"></i>
+                        <h4 class="font-bold mb-2 uppercase tracking-wide">Ավտոմատացում</h4>
+                        <p class="text-xs text-slate-500 uppercase leading-relaxed">Տուրբինների պտտման հաճախականության և լարման ավտոմատ կարգավորում։</p>
+                    </div>
+                    <div class="glass-effect p-8 rounded-3xl border border-white/5">
+                        <i class="fas fa-satellite-dish text-3xl text-green-500 mb-4"></i>
+                        <h4 class="font-bold mb-2 uppercase tracking-wide">Հեռաչափություն</h4>
+                        <p class="text-xs text-slate-500 uppercase leading-relaxed">Ջրի մակարդակի և ծախսի տվյալների փոխանցում իրական ժամանակում։</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="risks" class="py-24">
+            <h2 class="text-[10px] font-bold text-red-500 uppercase tracking-[0.5em] mb-4 text-center">04. Ռիսկերի Գնահատման Մատրիցա</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass-effect p-10 rounded-3xl border-l-4 border-red-500 hover:bg-red-500/5 transition">
+                    <h4 class="text-xl font-bold mb-4 uppercase italic">Հիդրոլոգիական Անկայունություն</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Գլոբալ տաքացման և տեղումների նվազման հետևանքով գետերի հոսքի կրճատումը հանգեցնում է գեներացիայի անկման մինչև 25%։ Սա ուղղակիորեն ազդում է հետգնման ժամկետների վրա։
+                    </p>
+                    <div class="w-full bg-slate-800 h-1 rounded-full overflow-hidden">
+                        <div class="bg-red-500 h-1 w-[85%]"></div>
+                    </div>
+                    <p class="text-[10px] text-red-400 mt-2 font-bold uppercase tracking-widest">Ռիսկի մակարդակ՝ Կրիտիկական</p>
+                </div>
+                <div class="glass-effect p-10 rounded-3xl border-l-4 border-yellow-500 hover:bg-yellow-500/5 transition">
+                    <h4 class="text-xl font-bold mb-4 uppercase italic">Տեխնիկական Դեգրադացիա</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Սարքավորումների բարոյական և ֆիզիկական մաշվածությունը բարձրացնում է վթարայնության գործակիցը։ Անհրաժեշտ է պարբերական վիբրացիոն և ջերմային աուդիտ։
+                    </p>
+                    <div class="w-full bg-slate-800 h-1 rounded-full overflow-hidden">
+                        <div class="bg-yellow-500 h-1 w-[55%]"></div>
+                    </div>
+                    <p class="text-[10px] text-yellow-400 mt-2 font-bold uppercase tracking-widest">Ռիսկի մակարդակ՝ Միջին</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="ecology" class="py-20">
+            <div class="flex flex-col md:flex-row gap-16 items-center">
+                <div class="md:w-1/2">
+                    <h2 class="text-[10px] font-bold text-blue-400 uppercase tracking-[0.4em] mb-4">05. Էկոլոգիական Պատասխանատվություն</h2>
+                    <h3 class="text-4xl font-bold mb-6 uppercase tracking-tighter italic">Կայուն Ջրօգտագործում</h3>
+                    <p class="text-slate-400 text-lg leading-relaxed mb-8">
+                        Էկոլոգիական թողքի անընդհատ մոնիթորինգը պարտադիր պայման է գետի էկոհամակարգի պահպանման համար։ Ջրի սակավության պայմաններում առաջնահերթությունը տրվում է բնությանը, ոչ թե էներգիայի արտադրությանը։
+                    </p>
+                    <div class="glass-effect p-8 rounded-2xl border-red-500/20">
+                        <p class="text-sm font-bold uppercase tracking-widest text-red-500 italic">
+                            «Առանց ձկնանցարանների և էկո-մոնիթորինգի համակարգերի շահագործումը համարվում է անթույլատրելի»։
+                        </p>
+                    </div>
+                </div>
+                <div class="md:w-1/2 glass-effect p-12 rounded-[50px] text-center border-blue-500/10 relative overflow-hidden">
+                    <div class="text-8xl font-black text-blue-500 mb-4 tracking-tighter">180+</div>
+                    <p class="text-sm font-bold uppercase tracking-[0.2em] text-white">Մոնիթորինգի տակ գտնվող կայաններ</p>
+                    <div class="my-8 h-[1px] bg-white/5 w-1/2 mx-auto"></div>
+                    <p class="text-xs text-slate-500 uppercase italic">ՀՀ տարածքում գործող ՓՀԷԿ-երի վիճակագրական տվյալներ</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="strategy" class="mb-32">
+            <div class="glass-effect p-16 rounded-[60px] border-green-500/20 text-center relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-green-500/5 blur-[100px] rounded-full"></div>
+                <h2 class="text-5xl font-black mb-10 uppercase tracking-tighter italic">Ռազմավարական Զարգացում</h2>
+                <p class="text-xl text-slate-400 max-w-4xl mx-auto mb-12 font-light">
+                    Հայաստանի էներգետիկ անկախության բանալին վերականգնվող աղբյուրների սիներգիան է։ ՀԷԿ-երի արդիականացումը և դրանց համակցումը արևային կայանների հետ թույլ կտա ստեղծել կայուն էներգահամակարգ։
+                </p>
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto text-left">
+                    <div class="bg-white/5 p-8 rounded-3xl border border-white/5 hover:border-green-500/30 transition">
+                        <h4 class="text-lg font-bold mb-2 uppercase text-green-400">Հիբրիդային Համակարգեր</h4>
+                        <p class="text-slate-500 text-[11px] uppercase font-bold italic tracking-wider leading-relaxed">ՀԷԿ + Արևային կայանների համակցում՝ օրվա տարբեր ժամերին առավելագույն արդյունավետության համար։</p>
+                    </div>
+                    <div class="bg-white/5 p-8 rounded-3xl border border-white/5 hover:border-blue-500/30 transition">
+                        <h4 class="text-lg font-bold mb-2 uppercase text-blue-400">Թվային Տվյալներ (Big Data)</h4>
+                        <p class="text-slate-500 text-[11px] uppercase font-bold italic tracking-wider leading-relaxed">Արհեստական բանականության կիրառումը հոսքերի կանխատեսման և արտադրողականության օպտիմալացման համար։</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
